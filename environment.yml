@@ -1,0 +1,13 @@
+name: dsrl
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11.11
+  - pip
+  - numpy
+  - matplotlib
+  - pyyaml
+  - pytest

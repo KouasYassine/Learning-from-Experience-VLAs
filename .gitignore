@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# External repositories
+external/
+
+# Model weights
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Training logs
+wandb/
+logs/
+runs/
+
+# Data
+data/
+
+# Credentials
+.env
+*.pem
