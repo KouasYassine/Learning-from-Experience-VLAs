@@ -31,3 +31,6 @@ data/
 # Credentials
 .env
 *.pem
+
+# Rerun recordings
+*.rrd
